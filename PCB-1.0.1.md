@@ -24,6 +24,7 @@ Divers :
 
 | Nom | Valeur | Format | Quantité | Information |
 |---|---|---|---|---|
+| Support CR1220 | CR1220 | CR1220 | 1 | CR1216/CR1220/CR1225 support |
 | CR1220 | CR1220 | CR1220 | 1 | CR1216/CR1220/CR1225 12mm 3V lithium coin cell |
 | J1 | JACK-PLUG0 | SPC4077 | 1 | DC power jack |
 | POWER | Led verte | 0805 | 1 ||
