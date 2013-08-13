@@ -1,8 +1,8 @@
-## Alimentation
+### Alimentation
 
 Tension : 5.0V ±5%
 
-## Entrées / Sorties
+### Entrées / Sorties
 
 | Nom | Mode « Board » | Mode « BCM » |
 |---|---|---|---|
@@ -13,11 +13,11 @@ Tension : 5.0V ±5%
 | DIP0 | 12 | GPIO18 |
 | DIP1 | 16 | GPIO23 |
 
-## Horloge temps réel
+### Horloge temps réel
 
-Adresse I2C : 0x68
+* Adresse I2C : 0x68
 
-## Convertisseur analogique / numérique
+### Convertisseur analogique / numérique
 
 * Adresse I2C : 0x6E
 * Tension minimale : -0.4V
