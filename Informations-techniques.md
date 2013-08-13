@@ -1,4 +1,4 @@
-Entrées / Sorties
+# Entrées / Sorties
 
 | Nom | Mode « Board » | Mode « BCM » |
 |---|---|---|---|
