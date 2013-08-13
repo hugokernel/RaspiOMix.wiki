@@ -1,7 +1,7 @@
 ## Alimentation
 
-Tension : 5.0V ±5%
-Courant mini (avec RaspberryPi) : ~700mA
+* Tension : 5.0V ±5%
+* Courant mini (sans RaspberryPi) : ~XXmA
 
 ## Entrées / Sorties
 
