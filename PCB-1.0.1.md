@@ -16,9 +16,9 @@ Composants actifs :
 
 | Nom | Valeur | Format | Quantité | Information |
 |---|---|---|---|---|
-| IC1 | MCP3424-E/SL | SOIC-14 | 1 | I2C Analog / Digital converter |
-| IC2 | DS1307 | SOIC-8 | 1 |  RTC Clock |
-| IC3 | TXB0108PWR | TSSOP20 | 1 | 8-Bit Bi-Directional Level Shifter |
+| IC1 | [MCP3424](http://ww1.microchip.com/downloads/en/DeviceDoc/22088c.pdf)-E/SL | SOIC-14 | 1 | I2C Analog / Digital converter |
+| IC2 | [DS1307](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf) | SOIC-8 | 1 |  RTC Clock |
+| IC3 | [TXB0108PWR](http://www.ti.com/lit/ds/symlink/txb0108.pdf) | TSSOP20 | 1 | 8-Bit Bi-Directional Level Shifter |
 
 Divers :
 
