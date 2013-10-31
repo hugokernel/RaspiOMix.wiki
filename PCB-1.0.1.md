@@ -5,7 +5,7 @@ Composants passifs :
 | Nom | Valeur | Format | Quantité | Information |
 |---|---|---|---|---|
 | C1, C3, C4, C5, C7, C28, C30, C31 | 100nf | 0805 | 8 ||
-| C6 | 10uf | ??? | 1 ||
+| C6 | 10uf | 1411 | 1 | Tantale|
 | C8, C9 | 220uf | Panasonic D | 2 ||
 | R1, R2 | 10kΩ | 0805 | 2 ||
 | R20, R22, R24, R26 | 10kΩ 0.1% | 0805 | 4 ||
