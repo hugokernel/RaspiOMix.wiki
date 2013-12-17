@@ -23,7 +23,7 @@ Insérez la pile bouton dans le connecteur en respectant la polarité.
 
 ## Alimentation
 
-Connectez une alimentation 5V (minimum 1,5A) au jack sur la carte RaspiO'Mix, la led verte : le RaspberryPi démarre.
+Connectez une alimentation 5V (minimum 1,5A) au jack sur la carte RaspiO'Mix, la led verte s'allume : le RaspberryPi démarre.
 
 # Premier pas
 
