@@ -27,6 +27,8 @@ Connectez une alimentation 5V (minimum 1,5A) au jack sur la carte RaspiO'Mix, la
 
 # Premier pas
 
+[Informations techniques 1.1.0](Informations-techniques-%281.1.0%29)
+
 ## Régler l'horloge temps réel
 
 Traduit de [ Adafruit : Set RTC Time](http://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-rtc-time)
@@ -48,5 +50,3 @@ Lire l'horloge :
 Écrire l'heure du système dans l'horloge :
 
 `sudo hwclock -w`
-
-[Informations techniques 1.1.0](Informations-techniques-%281.1.0%29)
