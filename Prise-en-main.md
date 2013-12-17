@@ -20,3 +20,33 @@ Insérez la pile bouton dans le connecteur en respectant la polarité.
 2. Branchez l'autre extrémité sur le RaspberryPi (attention au sens, aidez-vous de la photo ci-dessous)
 
 ![Branchement au RaspberryPi](http://www.digitalspirit.org/blog/public/Raspiomix/.raspiomix_action_m.jpg?693576676467096786)
+
+## Alimentation
+
+Connectez une alimentation 5V (minimum 1,5A) au jack sur la carte RaspiO'Mix, la led verte : le RaspberryPi démarre.
+
+# Premier pas
+
+## Régler l'horloge temps réel
+
+Traduit de [ Adafruit : Set RTC Time](http://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/set-rtc-time)
+
+`sudo modprobe rtc-ds1307`
+
+Si vous avez un RaspberryPi rev 1 :
+
+`echo ds1307 0x68 | sudo tee /sys/class/i2c-adapter/i2c-0/new_device`
+
+Si vous avez un RaspberryPi rev 2 :
+
+`echo ds1307 0x68 | sudo tee /sys/class/i2c-adapter/i2c-1/new_device`
+
+Lire l'horloge :
+
+`sudo hwclock -r`
+
+Écrire l'heure du système dans l'horloge :
+
+`sudo hwclock -w`
+
+[Informations techniques 1.1.0](Informations-techniques-%281.1.0%29)
