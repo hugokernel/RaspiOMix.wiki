@@ -9,7 +9,7 @@
 
 | Nom | Mode « Board » | Mode « BCM » |
 |---|---|---|---|
-| IO0 | 12 | GPIO4 |
+| IO0 | 12 | GPIO18 |
 | IO1 | 11 | GPIO17 |
 | IO2 | 13 | GPIO27 |
 | IO3 | 15 | GPIO22 |
