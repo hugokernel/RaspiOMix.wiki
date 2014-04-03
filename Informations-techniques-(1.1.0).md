@@ -18,7 +18,7 @@
 
 | Nom | Mode « Board » | Mode « BCM » |
 |---|---|---|---|
-| DIP0 | 7 | GPIO18 |
+| DIP0 | 7 | GPIO4 |
 | DIP1 | 16 | GPIO23 |
 
 ## Horloge temps réel
