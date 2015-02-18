@@ -23,7 +23,10 @@ Insérez la pile bouton dans le connecteur en respectant la polarité.
 
 ## Alimentation
 
-Connectez une alimentation 5V (minimum 1,5A) au jack sur la carte RaspiO'Mix, la led verte s'allume : le RaspberryPi démarre.
+Maintenant que la carte RaspiO'Mix est branchée sur le RaspberryPi, vous avez 2 solutions pour alimenter cet ensemble :
+
+- Alimentez directement votre RaspberryPi via le port microUsb comme habituellement : le RaspberryPi alimentera RaspiO'Mix
+- Connectez une alimentation 5V au jack sur la carte RaspiO'Mix, la led verte s'allume : RaspiO'Mix alimentera le RaspberryPi.
 
 # Premier pas
 
