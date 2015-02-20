@@ -13,6 +13,10 @@
 | IO1 | 11 | GPIO17 |
 | IO2 | 13 | GPIO27 |
 | IO3 | 15 | GPIO22 |
+| IO4 | 35 | GPIO19 |
+| IO5 | 33 | GPIO13 |
+| IO6 | 31 | GPIO06 |
+| IO7 | 29 | GPIO05 |
 
 ### Entrées / Sorties DIP
 
