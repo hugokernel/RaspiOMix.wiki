@@ -1,4 +1,4 @@
-_À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mix+ (RaspiO'Mix Plus)._
+_À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mix+ (RaspiO'Mix Plus) en raison des nombreuses nouvelles fonctionnalités._
 
 ## Alimentation
 
