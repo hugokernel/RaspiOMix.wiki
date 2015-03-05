@@ -21,9 +21,11 @@ Composants actifs :
 | Nom | Valeur | Format | Quantité | Information |
 |---|---|---|---|---|
 | IC1 | [TXS0108PWR](http://www.ti.com/lit/ds/symlink/txs0108e.pdf) | TSSOP20 | 1 | 8-Bit Bi-Directional Level Shifter |
-| IC2 | [TXS0104PWR](http://www.ti.com/lit/ds/symlink/txs0104e.pdf) | TSSOP14 | 1 | 4-Bit Bi-Directional Level Shifter |
+| IC2 | [TXB0104PWR](http://www.ti.com/lit/ds/symlink/txb0104e.pdf) | TSSOP14 | 1 | 4-Bit Bi-Directional Level Shifter |
 | IC3 | [DS1307](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf) | SOIC-8 | 1 |  RTC Clock |
 | IC4, IC5 | [MCP3424-E/SL](http://ww1.microchip.com/downloads/en/DeviceDoc/22088c.pdf) | SOP-14 | 2 | I2C Analog / Digital converter |
+| IC6 | [TMP101](http://www.ti.com/lit/ds/symlink/tmp100.pdf) | SOT23-6 | 1 | Digital temperature sensor (optionnel) |
+| IC7 | [EEPROM24] | SOIC8 | 1 | EEPROM |
 
 Divers :
 
@@ -35,4 +37,4 @@ Divers :
 | POWER | Led verte | 0805 | 1 ||
 | Q6 | 32.768kHz | TC26H | 1 ||
 | SW1 | DIP | EDG-02 | 1 | Dip switch ||
-| CON_xxx | Right angle | TWIG-4P | 11 ||
+| CON_xxx | Right angle | TWIG-4P | 20 ||
