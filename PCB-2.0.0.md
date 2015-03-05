@@ -7,7 +7,7 @@ Composants passifs :
 | C1 | 220uf | Panasonic D | 1 ||
 | C2, C3 | 1uf | 1411 | 2 | Tantale|
 | C4, C5, C6, C7, C8, C9, C10, C11 | 100nf | 0805 | 8 ||
-| CA0, CA1, CA2, CA3, CA4, CA5, CA6, CA7 | 100nf | 0805 | 8 | Optionnel |
+| CA0, CA1, CA2, CA3, CA4, CA5, CA6, CA7 | 100nf | 0805 | 8 (Optionnels) | |
 | R1 | 330Ω | 0805 | 1 ||
 | R2, R3 | 10kΩ | 0805 | 2 ||
 | R4, R5 | 1kΩ | 0805 | 2 ||
@@ -25,7 +25,7 @@ Composants actifs :
 | IC3 | [DS1307](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf) | SOIC-8 | 1 |  RTC Clock |
 | IC4, IC5 | [MCP3424-E/SL](http://ww1.microchip.com/downloads/en/DeviceDoc/22088c.pdf) | SOP-14 | 2 | I2C Analog / Digital converter |
 | IC6 | [TMP101](http://www.ti.com/lit/ds/symlink/tmp100.pdf) | SOT23-6 | 1 | Digital temperature sensor (optionnel) |
-| IC7 | EEPROM24 | SOIC8 | 1 | Optionnel |
+| IC7 | EEPROM24 | SOIC8 | 1 (Optionnel) | |
 
 Divers :
 
