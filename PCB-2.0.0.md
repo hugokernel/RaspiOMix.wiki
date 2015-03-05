@@ -25,7 +25,7 @@ Composants actifs :
 | IC3 | [DS1307](http://datasheets.maximintegrated.com/en/ds/DS1307.pdf) | SOIC-8 | 1 |  RTC Clock |
 | IC4, IC5 | [MCP3424-E/SL](http://ww1.microchip.com/downloads/en/DeviceDoc/22088c.pdf) | SOP-14 | 2 | I2C Analog / Digital converter |
 | IC6 | [TMP101](http://www.ti.com/lit/ds/symlink/tmp100.pdf) | SOT23-6 | 1 | Digital temperature sensor (optionnel) |
-| IC7 | [EEPROM24] | SOIC8 | 1 | EEPROM |
+| IC7 | EEPROM24 | SOIC8 | 1 | Optionnel |
 
 Divers :
 
