@@ -38,3 +38,4 @@ Divers :
 | Q6 | 32.768kHz | TC26H | 1 ||
 | SW1 | DIP | EDG-02 | 1 | Dip switch ||
 | CON_xxx | Right angle | TWIG-4P | 20 ||
+| Connecteur 40 | Droit | Connecteur droit 40 broches | 1 ||
