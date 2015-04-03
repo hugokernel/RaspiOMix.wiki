@@ -1,7 +1,7 @@
 ## Errata
 
-* Les repères de résistances RA3 et RB3 sont inversés sur le PCB
-* La masse de IC5 n'est pas reliée à la masse générale du PCB
+* Les repères de résistances RA3 et RB3 sont inversés sur le PCB (solution: néant, ça ne pose pas de souci)
+* La masse de IC5 n'est pas reliée à la masse générale du PCB (solution: relié via un strap les masses des condensateurs CA2 et CA6)
 
 ## Liste du matériel
 
