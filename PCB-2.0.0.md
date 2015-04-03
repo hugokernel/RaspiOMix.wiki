@@ -1,6 +1,6 @@
 ## Erreur
 
-* Les repères de résistances RA3 et RB3 sont inversés
+* Les repères de résistances RA3 et RB3 sont inversés sur le PCB
 
 ## Liste du matériel
 
