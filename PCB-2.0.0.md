@@ -1,6 +1,7 @@
 ## Erreur
 
 * Les repères de résistances RA3 et RB3 sont inversés sur le PCB
+* La masse de IC5 n'est pas reliée à la masse générale du PCB
 
 ## Liste du matériel
 
