@@ -1,3 +1,7 @@
+## Erreur
+
+* Les repères de résistances RA3 et RB3 sont inversés
+
 ## Liste du matériel
 
 Composants passifs :
