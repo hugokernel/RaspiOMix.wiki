@@ -1,3 +1,13 @@
+## Évolutions
+
+Il s'agit en fait d'un tout nouveau PCB au format Raspberry Hat, voir présentation : http://www.digitalspirit.org/blog/index.php/post/2015/02/20/Des-nouvelles-de-RaspiO-Mix
+
+* Format Raspberry Hat plus petit
+* On passe de 4 à 8 entrées / sorties
+* Le nombre d'entrées analogiques est doublé, passant ainsi à 8
+* 3 connecteurs I2C sont disponibles (2 auparavant)
+* Capteur I2C TMP10 (optionnel)
+
 ## Errata
 
 * Les repères de résistances RA3 et RB3 sont inversés sur le PCB (solution: néant, ça ne pose pas de souci)
