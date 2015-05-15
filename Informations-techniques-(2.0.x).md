@@ -27,7 +27,7 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 | DIP0 | 7 | GPIO4 |
 | DIP1 | 16 | GPIO23 |
 
-## Capteur de température TMP100
+## Capteur de température TMP100 (optionnel)
 
 * Adresse I2C : 0x4A
 
