@@ -27,10 +27,6 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 | DIP0 | 7 | GPIO4 |
 | DIP1 | 16 | GPIO23 |
 
-## Capteur de température TMP100 (optionnel)
-
-* Adresse I2C : 0x4A
-
 ## Horloge temps réel
 
 * Adresse I2C : 0x68
@@ -41,3 +37,7 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 * Adresse CAN1 I2C : 0x6A
 * Tension minimale : -0.4V
 * Tension maximale : +5.4V
+
+## Capteur de température TMP100 (optionnel)
+
+* Adresse I2C : 0x4A
