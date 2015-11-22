@@ -15,10 +15,10 @@ Il est possible de changer l'adresse des convertisseurs analogiques / numérique
 |---|---|---|
 | 0 | 0 | 0x68 |
 | 0 | Flottant | 0x69 |
-| 0 | 1 | 0x6A |
+| 0 | 1 | **0x6A** |
 | 1 | 0 | 0x6C |
 | 1 | Flottant | 0x6D |
-| 1 | 1 | 0x6E |
+| 1 | 1 | **0x6E** |
 | Flottant | 0 | 0x6B |
 | Flottant | 1 | 0x6F |
 | Flottant | Flottant | 0x68 |
