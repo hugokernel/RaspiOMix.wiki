@@ -33,8 +33,8 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 
 ## Convertisseur analogique / numérique
 
-* Adresse CAN0 I2C : 0x6E
-* Adresse CAN1 I2C : 0x6A
+* Adresse CAN0 I2C : 0x6E (voir [Adresses sur le bus I2C](Adresses-sur-le-bus-I2C))
+* Adresse CAN1 I2C : 0x6A (voir [Adresses sur le bus I2C](Adresses-sur-le-bus-I2C))
 * Tension minimale : -0.4V
 * Tension maximale : +5.4V
 
