@@ -11,6 +11,8 @@ Cette page concerne la carte RaspiO'Mix+.
 
 Il est possible de changer l'adresse des convertisseurs analogiques / numériques sur le port I2C à l'aide des cavalier (jumper) sur circuit ADR0, ADR1, ADR2 et ADR3, voici la table permettant de sélectionner l'adresse : 
 
+_En gras, vous apercevez les valeurs par défaut._
+
 | Adr0 / Adr2 | Adr1 / Adr3 | Adresse I2C |
 |---|---|---|
 | 0 | 0 | 0x68 |
