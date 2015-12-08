@@ -1,4 +1,4 @@
-Cette page concernant la carte RaspiO'Mix+.
+Cette page concerne la carte RaspiO'Mix+.
 
 ## Horloge temps réel
 
