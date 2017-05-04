@@ -8,7 +8,7 @@
 ### Entrées / Sorties directes
 
 | Nom | Mode « Board » | Mode « BCM » |
-|---|---|---|---|
+|---|---|---|
 | IO0 | 7 | GPIO4 |
 | IO1 | 11 | GPIO17 |
 | IO2 | 13 | GPIO27 |
@@ -17,7 +17,7 @@
 ### Entrées / Sorties DIP
 
 | Nom | Mode « Board » | Mode « BCM » |
-|---|---|---|---|
+|---|---|---|
 | DIP0 | 12 | GPIO18 |
 | DIP1 | 16 | GPIO23 |
 
