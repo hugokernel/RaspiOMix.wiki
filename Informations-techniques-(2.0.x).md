@@ -10,7 +10,7 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 ### Entrées / Sorties directes
 
 | Nom | Mode « Board » | Mode « BCM » |
-|---|---|---|---|
+|---|---|---|
 | IO0 | 12 | GPIO18 |
 | IO1 | 11 | GPIO17 |
 | IO2 | 13 | GPIO27 |
