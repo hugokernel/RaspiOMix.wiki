@@ -23,7 +23,7 @@ _À partir de la version 2.0.0 du pcb, la carte RaspiO'Mix est nommée RaspiO'Mi
 ### Entrées / Sorties DIP
 
 | Nom | Mode « Board » | Mode « BCM » |
-|---|---|---|---|
+|---|---|---|
 | DIP0 | 7 | GPIO4 |
 | DIP1 | 16 | GPIO23 |
 
